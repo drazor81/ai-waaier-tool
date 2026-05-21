@@ -1,0 +1,101 @@
+.adviceBox {
+  background-color: rgba(45, 45, 45, 0.03);
+  border-left: 4px solid var(--color-primary);
+  padding: 1.5rem;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  margin-bottom: 2rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .adviceBox {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+}
+
+.adviceTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.categoryCard {
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: var(--bg-surface);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 120px;
+}
+
+.categoryCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.categoryCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background-color: var(--cat-color, var(--border-color));
+}
+
+.cat1 { --cat-color: var(--color-cat1); }
+.cat2 { --cat-color: var(--color-cat2); }
+.cat3 { --cat-color: var(--color-cat3); }
+.cat4 { --cat-color: var(--color-cat4); }
+.cat5 { --cat-color: var(--color-cat5); }
+
+.categoryCard[data-recommended="true"] {
+  border-color: var(--cat-color);
+  background-color: color-mix(in srgb, var(--cat-color) 10%, transparent);
+}
+
+.recommendedBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: var(--cat-color);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-weight: bold;
+}
+
+.catNumber {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--cat-color);
+  margin-bottom: 0.25rem;
+}
+
+.catTitle {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+}

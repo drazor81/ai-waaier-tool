@@ -1,0 +1,61 @@
+.resultWrapper {
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  font-family: inherit;
+  line-height: 1.6;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.resultWrapper h1 {
+  font-size: 1.8rem;
+  margin-top: 1rem;
+}
+
+.resultWrapper h2 {
+  font-size: 1.4rem;
+  margin-top: 1.5rem;
+}
+
+.resultWrapper ul, .resultWrapper ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.resultWrapper p {
+  margin-bottom: 1rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+}
+
+.rightActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 600;
+  background-color: var(--cat-color);
+  color: white;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.cat1 { --cat-color: var(--color-cat1); }
+.cat2 { --cat-color: var(--color-cat2); }
+.cat3 { --cat-color: var(--color-cat3); }
+.cat4 { --cat-color: var(--color-cat4); }
+.cat5 { --cat-color: var(--color-cat5); }
